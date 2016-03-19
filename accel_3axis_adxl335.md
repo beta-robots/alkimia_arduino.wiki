@@ -1,4 +1,4 @@
-This program, with the corresponding Arduino set-up, reads data from the 3-axis accelerometer ADXL335. The readings are converted from ADC levels to voltages and then to acceleration (m/s2). All data is printed through serial port
+This program, with the corresponding Arduino set-up, reads data from the 3-axis accelerometer [ADXL335](http://www.analog.com/media/en/technical-documentation/data-sheets/ADXL335.pdf). The sensor readings are converted from ADC levels to voltages and then to acceleration (m/s2). All data is printed through serial port
  
 ![accel_3axis_adxl335.png](http://www.beta-robots.com/gitHubImgs/accel_3axis_adxl335.png)
 
