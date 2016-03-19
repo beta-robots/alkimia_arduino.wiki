@@ -7,7 +7,7 @@ Move to your favorited folder and just clone the btr-ino repository:
 ```shell
 $ git clone https://github.com/beta-robots/alkimia_arduino
 ```
-You will find the code at alkimia_arduino/src/[accel_3axis_adxl335 folder.
+You will find the code at alkimia_arduino/src/accel_3axis_adxl335 folder.
 
 ### Contact 
 You can report bugs or pose questions by mailing to devel [AT] beta-robots.com
