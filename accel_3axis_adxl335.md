@@ -1,0 +1,13 @@
+This program, with the corresponding Arduino set-up, reads data from the 3-axis accelerometer ADXL335. The readings are converted from ADC levels to voltages and then to acceleration (m/s2). All data is printed through serial port
+ 
+![accel_3axis_adxl335.png](http://www.beta-robots.com/gitHubImgs/accel_3axis_adxl335.png)
+
+### How to get the code
+Move to your favorited folder and just clone the btr-ino repository:
+```shell
+$ git clone https://github.com/beta-robots/alkimia_arduino
+```
+You will find the code at alkimia_arduino/src/[accel_3axis_adxl335 folder.
+
+### Contact 
+You can report bugs or pose questions by mailing to devel [AT] beta-robots.com
